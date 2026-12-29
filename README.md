@@ -1,2 +1,2 @@
-# App neve: Metu
-## Leiras: ez az én appom
+# App neve: Portfolio
+## Leiras: féléves projekt
